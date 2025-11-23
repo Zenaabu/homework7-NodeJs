@@ -1,0 +1,76 @@
+/* Zena Abu Mifleh - 326226297 + Marsel Khoury - 212232987*/
+
+.body {
+  margin: auto;
+  padding: 20px;
+}
+
+/* Makes the whole page use all the screen.
+we added this div so we can make the main content takes up the whole space and so pushes the
+footer to the bottom using flex.
+*/
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navigator {
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.link {
+  margin: 1%;
+}
+
+.title {
+  color: rgb(119, 119, 209);
+  text-align: center;
+  margin-top: 5%;
+}
+
+/* 
+its the middle section of the page.
+flex: 1 makes it take up all remaining space,
+so the footer is pushed down to the bottom when content is short.
+*/
+.main {
+  flex: 1;
+}
+
+.content {
+  margin: 5%;
+}
+
+/* styling it so all the elements (image, author, quote) will be arranged in a column*/
+.bookDiv {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  flex: 1;
+}
+
+.image {
+  display: block;
+  max-width: 30%;
+  margin: auto;
+}
+.author {
+  text-align: center;
+  font-size: 1.5rem;
+  margin: 1%;
+  color: rgb(119, 119, 209);
+}
+
+.quote {
+  text-align: left;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  color: rgb(119, 119, 209);
+}
